@@ -12,7 +12,7 @@ a = API(StageName='dev',DefinitionUri='s3://your-bucket/your-swagger.yml',
 * Auth: _ApiAuth_
 * BinaryMediaTypes: _List_
 * CanarySetting: _CanarySetting_
-* Cors: _String _ | _CorsConfiguration_
+* Cors: _String_ | _CorsConfiguration_
 * Domain: _DomainConfiguration_
 * EndpointConfiguration: _EndpointConfiguration_
 * GatewayResponses: _Map_
